@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.54.0 (2026-12-02)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat: one-command dev setup for any editor, agent or worktree by @a6kme in https://github.com/dograh-hq/dograh/pull/1054
+### Bug Fixes
+* fix(ui): improve Dograh service-key onboarding and navigation by @a6kme in https://github.com/dograh-hq/dograh/pull/1056
+* fix(ui): use the organization calendar day in Daily Reports by @DivyamTalwar in https://github.com/dograh-hq/dograh/pull/1066
+* fix(dev): follow logs across service restarts by @DivyamTalwar in https://github.com/dograh-hq/dograh/pull/1064
+### Documentation
+* docs: fix relative links that 404 and redirect moved pages by @mintlify[bot] in https://github.com/dograh-hq/dograh/pull/1067
+### Other Changes
+* Bump Pipecat to v1.17.0 and adapt service contracts by @a6kme in https://github.com/dograh-hq/dograh/pull/1058
+
+## New Contributors
+* @mintlify[bot] made their first contribution in https://github.com/dograh-hq/dograh/pull/1067
+* @DivyamTalwar made their first contribution in https://github.com/dograh-hq/dograh/pull/1066
+
+**Full Changelog**: https://github.com/dograh-hq/dograh/compare/dograh-v1.53.0...dograh-v1.54.0
+
 ## 1.53.0 (2026-11-30)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
